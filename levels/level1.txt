@@ -1,0 +1,146 @@
+# NPC FORMAT:
+# .n type x y scale damage health speed
+# GIF NPC FORMAT: .s number x y scale damage health speed jumpHeight
+# Uses assets/a-terrain/a-object-(number).gif. jumpHeight is a positive value in pixels.
+#
+# OBJECT FORMAT:
+# .o number x y scale p/e d/s [drag]
+# ANIMATED GIF OBJECT FORMAT:
+# .i number x y scale p/e d/s [drag]
+# Uses assets/a-terrain/a-object-(number).gif. Same collision/movement rules as .o.
+# Example: .i 1 5055 329 0.25 e d 180
+# p = player passes through, e = solid
+# d = movable, s = fixed
+# drag = maximum push speed in pixels per second (0-300); defaults to 100 for d
+#
+# TOUCH-DAMAGE OBJECT FORMAT:
+# .r number x y damage p/e
+# p = player passes through; e = solid and blocks movement (can stand on it).
+# Uses object-(number).png at scale 0.25. Damage is applied each game update
+# while the player touches it (dash invulnerability still protects the player).
+# Example: .r 3 4000 700 30 p
+#
+# INVISIBLE LADDER / CLIMB AREA:
+# .m x y height [width]
+# x is the centre, y is the bottom, height is the climbable height.
+# Width is optional and defaults to 50 px. W climbs up; S climbs down.
+# Example: .m 1000 649 200 100
+#
+# GROUND HOLES:
+# .g x [width]
+# The ground fills the full 300-section map automatically.
+# A .g x entry removes the single ground tile containing x.
+# A width removes all ground tiles touched by that horizontal interval.
+
+.o 3 4000 200 1.5 e s
+.o 4 3900 540 1.25 p s
+.m 3912 649 250 60
+.o 4 3900 348 1.25 p s
+.o 5 3640 450 0.25 e s 
+.o 5 3765 300 0.25 e s
+.o 5 4350 550 0.25 e s
+.o 5 4590 400 0.25 e s
+.o 5 4820 400 0.25 e s
+.o 5 5050 400 0.25 e s
+.o 1 5000 320 0.25 e d 180
+.o 6 2350 649 5.0 p s
+.o 7 5910 649 5.0 e s 
+.o 7 5910 569 5.0 e s 
+.o 7 5910 489 5.0 e s
+.o 7 5910 249 5.0 e s
+.o 7 5910 169 5.0 e s
+.o 7 5910 89 5.0 e s
+.o 7 5910 9 5.0 e s
+.o 7 5990 649 5.0 e s
+.o 7 6070 649 5.0 e s
+.o 7 6150 649 5.0 e s
+.o 7 6230 649 5.0 e s
+.o 7 6310 649 5.0 e s
+.o 7 6390 649 5.0 e s
+.o 7 6470 649 5.0 e s
+.o 7 6550 649 5.0 e s
+.o 7 6630 649 5.0 e s
+.o 7 6710 649 5.0 e s
+.o 7 6790 649 5.0 e s
+.o 7 6870 649 5.0 e s
+.o 7 6950 649 5.0 e s 
+.o 7 7030 649 5.0 e s 
+.o 7 7110 649 5.0 e s 
+.o 7 7110 569 5.0 e s 
+# lava
+.i 3 5990 547 0.8 p s r w 200
+.i 3 6086 547 0.8 p s r w 200
+.i 3 6176 547 0.8 p s r w 200
+.i 3 6272 547 0.8 p s r w 200
+.i 3 6368 547 0.8 p s r w 200
+.i 3 6464 547 0.8 p s r w 200
+.i 3 6560 547 0.8 p s r w 200
+.i 3 6656 547 0.8 p s r w 200
+.i 3 6752 547 0.8 p s r w 200
+.i 3 6848 547 0.8 p s r w 200
+.i 3 6944 547 0.8 p s r w 200
+.i 3 7040 547 0.8 p s r l 200
+#
+.n zombie 4191 273 2.5 20 100 200
+.s 7 8000 300 1.5 30 200 350 200 .u 9 0.35 p 0
+.o 8 5910 409 5.0 p s 
+.o 8 5910 329 5.0 p s
+.i 5 5887 329 1.0 p s
+.i 6 5240 304 0.8 p s
+.i 3 7040 547 0.8 p s
+.o 7 7110 489 5.0 e s
+#
+.o 7 7110 569 5.0 e s
+.o 7 8710 569 5.0 e s
+.o 7 8710 649 5.0 e s
+#
+.o 7 7110 569 5.0 e s
+.o 7 7190 489 5.0 e s
+.o 7 7270 489 5.0 e s
+.o 7 7350 489 5.0 e s
+.o 7 7430 489 5.0 e s
+.o 7 7510 489 5.0 e s
+.o 7 7590 489 5.0 e s
+.o 7 7670 489 5.0 e s
+.o 7 7750 489 5.0 e s
+.o 7 7830 489 5.0 e s
+.o 7 7910 489 5.0 e s
+.o 7 7990 489 5.0 e s
+.o 7 8070 489 5.0 e s
+.o 7 8150 489 5.0 e s
+.o 7 8230 489 5.0 e s
+.o 7 8310 489 5.0 e s
+.o 7 8390 489 5.0 e s
+.o 7 8470 489 5.0 e s
+.o 7 8550 489 5.0 e s
+.o 7 8630 489 5.0 e s
+.o 7 8710 489 5.0 e s
+.o 9 800 669 0.35 e s
+.o 9 5000 669 0.35 e s
+.o 7 6550 489 5.0 e s
+.o 7 6550 569 5.0 e s
+.u 4 900 629 0.35 s 2
+.q 5110 628
+
+.o 5 10200 600 0.25 e s
+.o 5 10430 490 0.25 e s 
+.o 5 10660 490 0.25 e s
+.o 10 11000 649 5.0 e s
+
+
+
+
+
+# ITEM FORMAT:
+# .u gifNumber x y scale s/p pngNumber
+# The GIF is assets/a-terrain/a-object-(gifNumber).gif.
+# s = scroll (opens assets/Terrain/object-(pngNumber).png until ESC)
+# p = healing potion (+100 health, capped at 100); PNG number is ignored.
+# Items bob vertically by 20 px and are collected with F from within 5 px.
+#
+# NPC LOOT: append `.u gifNumber scale s/p pngNumber` to a .n or .s line.
+# The item appears at the NPC's death position.
+# Example normal item: .u 7 3000 649 1.0 p 0
+# Example scroll item: .u 7 3200 649 1.0 s 8
+# Example NPC with potion drop:
+# .s 3 3500 400 1.5 20 100 180 200 .u 7 1.0 p 0
