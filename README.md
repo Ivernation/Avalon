@@ -1,2 +1,35 @@
 # Avalon
-A sort of 2.5D game where boy travels through different obstacles and terrain drawn to what's at the end
+A 2D game where boy travels through different obstacles and terrain drawn to what's at the end
+
+very mysterious I know Avalon was inspired by another game I was building called
+Enigma but as Avalon grew it started to become its own thing — not to sound like I've been doing
+game development for 10 years I've been doing it maybe a week, which I know is questionable considering my earlier statement
+
+The game is basically just where a boy with a very dull sword aparenly completes obstacles to get to the end.
+Ther are all sorts of obsticles that will take minuts at most plus a couple deaths to complete
+thins like zombies bosses lave spiks and not so frienly NPCs.
+
+The game is mainly designed to *scare* the user but I dont really know it will be all that scary in reality.
+After forming an emotional bond with the game, I'm trying my best to make it look as nice as possible there might still be texture and items that do not look or fit in all that well but with time I will change them for better ones
+
+ before I continue I want toto make a few things clear: **I did not make any of the assets**
+ I'm not that good with drawing :o The environment music and png/gif assets where not made by me I simply got
+ from online websites. All the assets where listed **royalty free** so ther's no implication there
+ but I want to provide credit to the artist for the backround music
+
+ ### C418
+ **[~cat] [~Aria Math]**
+
+ ### Be Still the Earth & We Dream of Eden
+ **[~soma]**
+
+ ### Simon Folwar
+ **[~Skylight]**
+
+ I made sure all the songs had permission from the artist to use as I'm using them now for Avalon not direct permission but from each songs licens
+
+ ## AI
+ I want to be honest for this project I used ai to generate asset png's explain how the code worked as I was using a c++ library that didn't have an up-to-date tutorial — or at least not one I could find. That's about its extent but I wanted to be transparernt
+
+ The game uses a custom-built C++ engine powered by SFML, with terrain, objects, NPCs and other world elements loaded through external level files. The player can move, jump, fight enemies, interact with objects, collect items and use abilities such as dashing. NPCs have configurable health, movement speed, damage and AI behaviours, while the world includes checkpoints and a respawn system. The engine supports animated sprites, environmental textures, background music and sound effects. Its terrain system dynamically loads nearby sections of the map to keep performance stable, allowing large levels to be explored without loading the entire world at once. Most gameplay elements are managed independently, making it possible to expand levels, introduce new objects and adjust gameplay mechanics without rebuilding the entire game from scratch.
+ 
