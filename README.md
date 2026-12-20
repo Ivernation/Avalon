@@ -36,4 +36,6 @@ After forming an emotional bond with the game, I'm trying my best to make it loo
  The game uses a custom c++ engine powered by SFML, with terrain, objects, NPCs and other world elements loaded through external level.txt files, or, a file. The txt files simply tell the game where every object goes using a system, I decided to call the norg system :| It's also why my Hackatime says I spend most of my time writing text.
  
 Players can move, jump, fight enemies, interact with objects, collect items and use abilities such as dashing that come from the player's animation png. NPCs have configurable health, movement speed, damage and AI behaviours that I tinker in the txt files. The world includes checkpoints and a respawn system. The engine supports animated sprites, environmental textures, background music and sound effects that were not easy to implement by the way. The game's terrain system loads nearby sections of the map to keep it *anti-laggy*, which means *we* can explore large levels without loading the entire world at once. Most gameplay elements are managed independently, meaning it's possible to expand levels, introduce new objects and adjust gameplay mechanics without rebuilding the entire game from scratch.
+
+## How to run
  
