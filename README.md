@@ -38,4 +38,21 @@ After forming an emotional bond with the game, I'm trying my best to make it loo
 Players can move, jump, fight enemies, interact with objects, collect items and use abilities such as dashing that come from the player's animation png. NPCs have configurable health, movement speed, damage and AI behaviours that I tinker in the txt files. The world includes checkpoints and a respawn system. The engine supports animated sprites, environmental textures, background music and sound effects that were not easy to implement by the way. The game's terrain system loads nearby sections of the map to keep it *anti-laggy*, which means *we* can explore large levels without loading the entire world at once. Most gameplay elements are managed independently, meaning it's possible to expand levels, introduce new objects and adjust gameplay mechanics without rebuilding the entire game from scratch.
 
 ## How to run
+It's not too complicated, just follow these steps. The game is an exe file that's only made for 64-bit Windows
+
+### .1
+do not use any files in this repository instead visit the latest [release](https://github.com/Ivernation/Avalon/releases/tag/v0.1.0) for Avalon and download Avalon-Windows.zip
+
+### .2
+Extract the .zip file and open it. Inside you should find the source code for Avalon, plus the Avalon environment which is in a subfolder named [Avalon~evn]
+
+### .3
+Open [Avalon~evn] inside you'll find the games source code, dependencies and the executable itself.
+
+### 4
+Launch Avalon by double left clicking the Avalon.exe file which should open the game :D
+
+
+
+
  
