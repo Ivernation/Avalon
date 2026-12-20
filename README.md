@@ -40,16 +40,16 @@ Players can move, jump, fight enemies, interact with objects, collect items and 
 ## How to run
 It's not too complicated, just follow these steps. The game is an exe file that's only made for 64-bit Windows
 
-### .1
+### |~1~|
 do not use any files in this repository instead visit the latest [release](https://github.com/Ivernation/Avalon/releases/tag/v0.1.0) for Avalon and download Avalon-Windows.zip
 
-### .2
+### |~2~|
 Extract the .zip file and open it. Inside you should find the source code for Avalon, plus the Avalon environment which is in a subfolder named [Avalon~evn]
 
-### .3
+### |~3~|
 Open [Avalon~evn] inside you'll find the games source code, dependencies and the executable itself.
 
-### 4
+### |~4~|
 Launch Avalon by double left clicking the Avalon.exe file which should open the game :D
 
 
