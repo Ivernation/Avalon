@@ -6,8 +6,8 @@ Enigma but as Avalon grew it started to become its own thing — not to sound li
 game development for 10 years I've been doing it maybe a week, which I know is questionable considering my earlier statement
 
 The game is basically just where a boy with a very dull sword aparenly completes obstacles to get to the end.
-Ther are all sorts of obsticles that will take minuts at most plus a couple deaths to complete
-thins like zombies bosses lave spiks and not so frienly NPCs.
+Ther are all sorts of obstacles that will take minutes at most plus a couple deaths probably to complete
+things like zombies bosses lave spiks and not so frienly NPCs.
 
 The game is mainly designed to *scare* the user but I dont really know it will be all that scary in reality.
 After forming an emotional bond with the game, I'm trying my best to make it look as nice as possible there might still be texture and items that do not look or fit in all that well but with time I will change them for better ones
